@@ -1,0 +1,7 @@
+{
+	"type": "module",
+	"dependencies": {
+		"@redis/json": "^5.12.1",
+		"redis": "^5.12.1"
+	}
+}
